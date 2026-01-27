@@ -5,9 +5,9 @@ Este projeto foi criado como parte de um estudo aprofundado em desenvolvimento b
 
 # A aplicação permite:
 
-Cadastro de clientes
-Cadastro de produtos
-Criação de pedidos com múltiplos itens
-Cálculo automático do total do pedido
-Controle de status do pedido
+Cadastro de clientes;
+Cadastro de produtos;
+Criação de pedidos com múltiplos itens;
+Cálculo automático do total do pedido;
+Controle de status do pedido;
 
